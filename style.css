@@ -1573,7 +1573,7 @@ footer a:hover { color: var(--or-clair); }
 
 .test-item.attention {
   background: #f3f9ec;
-  border-color: #ffd54f;
+  border-color: #a9d19a;
 }
 
 .test-icone {
@@ -1597,7 +1597,7 @@ footer a:hover { color: var(--or-clair); }
 .encart-nanisme {
   margin-top: 16px;
   background: #f3f9ec;
-  border-left: 4px solid #ffc107;
+  border-left: 4px solid #86b873;
   padding: 16px 20px;
   border-radius: 0 10px 10px 0;
   font-size: 14px;
@@ -1605,7 +1605,7 @@ footer a:hover { color: var(--or-clair); }
   color: #3a5a38;
 }
 
-.encart-nanisme strong { color: #e65100; }
+.encart-nanisme strong { color: #2f6b3d; }
 
 /* ===== ARBRE GÉNÉALOGIQUE ===== */
 .arbre-genealogique {
@@ -2390,7 +2390,7 @@ footer a:hover { color: var(--or-clair); }
   align-items: center;
   justify-content: center;
   gap: 0.7rem;
-  background: linear-gradient(135deg, #e6f1df, #2a1e10);
+  background: linear-gradient(135deg, #e6f1df, #d9ecce);
   border: 1px solid var(--or);
   border-radius: 12px;
   padding: 1.2rem 2rem;
@@ -2436,7 +2436,7 @@ footer a:hover { color: var(--or-clair); }
 }
 
 .carte-avis-google {
-  background: linear-gradient(160deg, #1e1510, #2e2015);
+  background: linear-gradient(160deg, #eaf5e3, #d9ecce);
   border: 1px solid rgba(134,184,115,0.25);
   border-radius: 12px;
   padding: 1.4rem 1.5rem 1.5rem;
