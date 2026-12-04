@@ -1391,7 +1391,7 @@ footer a:hover { color: var(--or-clair); }
 
 /* ── Dropdowns : les anciens .dropdown-content dans la nav sont cachés ── */
 /* Le vrai panel est #dd-panel, enfant de <body>, géré par burger.js     */
-.dropdown-content { display: none; }
+.dropdown-content { display: none !important; }
 
 /* ── Desktop : hover sur le panel via JS (même logique) ──────────────── */
 /* Rien à faire en CSS — burger.js gère tout */
@@ -2957,48 +2957,3 @@ footer a:hover { color: var(--brun-loup); }
 }
 .chiens-vide .chiens-vide-icone { font-size: 2.4rem; display: block; margin-bottom: 0.5rem; }
 .chiens-vide p { margin: 0 0 0.8rem; }
-
-/* Menu déroulant flottant, hors du conteneur à défilement mobile */
-#dd-panel {
-  position: fixed;
-  z-index: 1000;
-  background: var(--noir);
-  border: 1px solid var(--or);
-  border-radius: 6px;
-  box-shadow: 0 6px 18px rgba(40,72,46,.2);
-  max-height: 70vh;
-  overflow-y: auto;
-}
-#dd-panel[hidden] { display: none; }
-#dd-panel a {
-  display: block;
-  padding: 10px 14px;
-  font: bold .85rem Arial, sans-serif;
-  color: var(--brun-loup);
-  text-decoration: none;
-}
-#dd-panel a:hover, #dd-panel a:focus-visible {
-  background: var(--or-clair);
-  color: var(--orange);
-}
-
-/* Sous-catégories du menu Nos chiennes */
-#dd-panel .dd-category + .dd-category { border-top: 1px solid var(--or-clair); }
-#dd-panel .dd-category summary {
-  padding: 10px 14px;
-  font: bold .85rem Arial, sans-serif;
-  color: var(--brun-loup);
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-}
-#dd-panel .dd-category summary::-webkit-details-marker { display: none; }
-#dd-panel .dd-category summary::after { content: '▸'; }
-#dd-panel .dd-category[open] summary::after { content: '▾'; }
-#dd-panel .dd-category summary:hover, #dd-panel .dd-category summary:focus-visible { background: var(--or-clair); }
-#dd-panel .dd-entries { background: var(--blanc-neige); }
-#dd-panel .dd-entries a { padding-left: 28px; }
-#dd-panel .dd-entries:empty { min-height: 24px; }
